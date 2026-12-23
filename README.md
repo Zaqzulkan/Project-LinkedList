@@ -18,4 +18,9 @@ A linked list in plain JavaScript. JavaScript already has arrays, so this is com
 node main.js
 ```
 
+## What I practiced
+
+- Nodes that only know their neighbour
+- Walking a list by hand, without an index to hold on to
+
 Part of [The Odin Project](https://www.theodinproject.com/).
